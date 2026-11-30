@@ -1,0 +1,14 @@
+{
+  "name": "Pulire — 바람길 퍼즐",
+  "short_name": "Pulire",
+  "description": "가구와 창문을 배치해 방 안에 공기를 보내는 게임",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8eee5",
+  "theme_color": "#e8eee5",
+  "icons": [
+    { "src": "./app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

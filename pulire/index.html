@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#e8eee5" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Pulire" />
+    <title>Pulire</title>
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="128x128" href="./icon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap");
+      :root {
+        --ink: #17231e;
+        --muted: #78827b;
+        --green: #c8f36b;
+        --deep: #1e3028;
+        --paper: #f5f7f1;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        overflow: hidden;
+      }
+      body {
+        background: #e8eee5;
+        color: var(--ink);
+        font-family: Manrope, "Noto Sans KR", sans-serif;
+      }
+      .scene {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+        background: #e8eee5;
+      }
+      .scene canvas {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        touch-action: none;
+      }
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+      .hud {
+        position: absolute;
+        z-index: 2;
+        top: max(14px, env(safe-area-inset-top));
+        left: max(14px, env(safe-area-inset-left));
+        display: flex;
+        gap: 9px;
+        align-items: stretch;
+      }
+      .stat {
+        min-width: 116px;
+        padding: 9px 13px;
+        border: 1px solid #ffffffc7;
+        border-radius: 14px;
+        background: #ffffffed;
+        box-shadow: 0 5px 18px #24352a12;
+      }
+      .stat-label {
+        display: block;
+        color: #778279;
+        font-size: 9px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+      }
+      .stat-value {
+        display: block;
+        margin-top: 2px;
+        font-size: 20px;
+        line-height: 1.2;
+        font-weight: 800;
+        letter-spacing: -0.6px;
+      }
+      .stat-value small {
+        font-size: 10px;
+        color: #8b948d;
+        font-weight: 600;
+        letter-spacing: 0;
+      }
+      .score-meter {
+        height: 4px;
+        margin-top: 6px;
+        overflow: hidden;
+        border-radius: 5px;
+        background: #e7ebdf;
+      }
+      .score-meter i {
+        display: block;
+        width: 0;
+        height: 100%;
+        border-radius: 5px;
+        background: #a8d455;
+        transition: width 0.2s;
+      }
+      .best-row {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 7px;
+        color: #778279;
+        font-size: 9px;
+      }
+      .best-row b {
+        color: #50634f;
+        font:
+          500 10px "DM Mono",
+          monospace;
+      }
+      .temperature .stat-value {
+        color: #b77f39;
+      }
+      .window-control {
+        position: absolute;
+        z-index: 2;
+        top: max(14px, env(safe-area-inset-top));
+        right: max(14px, env(safe-area-inset-right));
+        width: 160px;
+        padding: 10px 12px;
+        border: 1px solid #ffffffc7;
+        border-radius: 14px;
+        background: #ffffffed;
+        box-shadow: 0 5px 18px #24352a12;
+      }
+      .window-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 10px;
+        font-weight: 700;
+        color: #66736a;
+      }
+      .window-head output {
+        font:
+          11px "DM Mono",
+          monospace;
+        color: #587342;
+      }
+      .range {
+        display: block;
+        width: 100%;
+        margin: 8px 0 0;
+        accent-color: #84b742;
+      }
+      .start {
+        position: absolute;
+        z-index: 2;
+        left: 50%;
+        bottom: max(18px, env(safe-area-inset-bottom));
+        transform: translateX(-50%);
+        min-width: 210px;
+        height: 52px;
+        padding: 0 24px;
+        border: 0;
+        border-radius: 16px;
+        background: var(--deep);
+        box-shadow: 0 8px 24px #17231e30;
+        color: #fff;
+        font:
+          700 14px "Noto Sans KR",
+          sans-serif;
+        cursor: pointer;
+        transition:
+          background 0.2s,
+          transform 0.2s;
+      }
+      .start:hover:not(:disabled) {
+        background: #2d4939;
+        transform: translateX(-50%) translateY(-2px);
+      }
+      .start:disabled {
+        background: #ffffffed;
+        color: #526157;
+        box-shadow: 0 5px 18px #24352a12;
+        cursor: default;
+      }
+      .completion {
+        position: absolute;
+        inset: 0;
+        z-index: 5;
+        display: grid;
+        place-items: center;
+        background: #14231dbb;
+        padding: 20px;
+      }
+      .completion[hidden] {
+        display: none;
+      }
+      .dialog {
+        width: min(100%, 340px);
+        padding: 25px;
+        border-radius: 20px;
+        background: #fff;
+        text-align: center;
+        box-shadow: 0 20px 70px #0b171050;
+      }
+      .dialog .emoji {
+        font-size: 32px;
+      }
+      .dialog h2 {
+        margin: 9px 0 5px;
+        font-size: 23px;
+        letter-spacing: -1px;
+      }
+      .dialog p {
+        margin: 0 0 18px;
+        color: var(--muted);
+        font-size: 12px;
+      }
+      .final-score {
+        margin-bottom: 14px;
+        padding: 11px;
+        border-radius: 11px;
+        background: #f3f7ed;
+        font-size: 12px;
+      }
+      .final-score strong {
+        margin-left: 6px;
+        font-size: 21px;
+      }
+      .final-results {
+        display: grid;
+        gap: 8px;
+        margin-bottom: 14px;
+      }
+      .final-results div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 12px;
+        border-radius: 11px;
+        background: #f3f7ed;
+        color: #647166;
+        font-size: 11px;
+      }
+      .final-results strong { color: #26382d; font-size: 20px; }
+      .final-results small { color: #8b948d; font-size: 10px; font-weight: 500; }
+      .dialog-actions {
+        display: grid;
+        gap: 8px;
+      }
+      .dialog-actions button {
+        height: 44px;
+        border: 0;
+        border-radius: 11px;
+        font:
+          700 12px "Noto Sans KR",
+          sans-serif;
+        cursor: pointer;
+      }
+      .again {
+        background: var(--deep);
+        color: #fff;
+      }
+      .newgame {
+        background: #edf3e8;
+        color: #334b38;
+      }
+      .welcome {
+        position: absolute;
+        inset: 0;
+        z-index: 6;
+        display: grid;
+        place-items: center;
+        padding: 20px;
+        background: #14231d70;
+        backdrop-filter: blur(5px);
+      }
+      .welcome[hidden] {
+        display: none;
+      }
+      .welcome-card {
+        width: min(100%, 390px);
+        padding: 28px;
+        border: 1px solid #ffffffd9;
+        border-radius: 23px;
+        background: #fff;
+        text-align: center;
+        box-shadow: 0 24px 80px #10221830;
+      }
+      .welcome-mark {
+        width: 56px;
+        height: 56px;
+        object-fit: contain;
+        margin: 0 auto 12px;
+      }
+      .welcome-card h1 {
+        margin: 0;
+        font-size: 27px;
+        letter-spacing: -1.2px;
+      }
+      .welcome-card > p {
+        margin: 8px 0 19px;
+        color: #768078;
+        font-size: 12px;
+        line-height: 1.65;
+      }
+      .howto {
+        display: grid;
+        gap: 8px;
+        margin: 0 0 19px;
+        text-align: left;
+      }
+      .howto div {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: #f5f8f2;
+        color: #536157;
+        font-size: 11px;
+        line-height: 1.45;
+      }
+      .howto b {
+        display: grid;
+        flex: 0 0 23px;
+        height: 23px;
+        place-items: center;
+        border-radius: 8px;
+        background: #e6f1d5;
+        color: #4c6b35;
+        font:
+          700 11px "DM Mono",
+          monospace;
+      }
+      .welcome-go {
+        width: 100%;
+        height: 46px;
+        border: 0;
+        border-radius: 12px;
+        background: var(--deep);
+        color: #fff;
+        font:
+          700 12px "Noto Sans KR",
+          sans-serif;
+        cursor: pointer;
+      }
+      .welcome-tip {
+        display: block;
+        margin-top: 10px;
+        color: #9aa198;
+        font-size: 9px;
+      }
+      @media (max-width: 520px) {
+        .hud {
+          top: max(10px, env(safe-area-inset-top));
+          left: max(10px, env(safe-area-inset-left));
+          gap: 6px;
+        }
+        .stat {
+          min-width: 92px;
+          padding: 8px 10px;
+          border-radius: 12px;
+        }
+        .stat-label {
+          font-size: 8px;
+        }
+        .stat-value {
+          font-size: 18px;
+        }
+        .window-control {
+          top: auto;
+          right: 10px;
+          bottom: max(84px, calc(env(safe-area-inset-bottom) + 76px));
+          width: 132px;
+          padding: 9px 10px;
+          border-radius: 12px;
+        }
+        .window-head {
+          font-size: 9px;
+        }
+        .start {
+          bottom: max(14px, env(safe-area-inset-bottom));
+          min-width: 190px;
+          height: 48px;
+          font-size: 13px;
+        }
+        .dialog {
+          padding: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="scene" id="scene">
+      <canvas id="room" aria-label="드래그해서 가구를 배치하는 방"></canvas>
+      <span class="sr-only" id="status">준비됐어요</span>
+      <section class="hud" aria-label="게임 상태">
+        <div class="stat">
+          <span class="stat-label">바람길 점수</span
+          ><span class="stat-value" id="score">0<small> / 100</small></span>
+          <div class="score-meter"><i id="meter"></i></div>
+          <div class="best-row">
+            <span>이 방 최고 기록</span><b id="bestScore">0</b>
+          </div>
+        </div>
+        <div class="stat temperature">
+          <span class="stat-label">방 온도</span
+          ><span class="stat-value" id="warmth">100<small> / 100</small></span>
+        </div>
+      </section>
+      <label class="window-control"
+        ><span class="window-head"
+          ><span>창문 열기</span><output id="windowVal">60%</output></span
+        ><input
+          class="range"
+          id="windowRange"
+          type="range"
+          min="25"
+          max="100"
+          value="60"
+          aria-label="창문 열기"
+      /></label>
+      <button class="start" id="start">바람길 만들기 시작</button>
+      <div class="welcome" id="welcome">
+        <section class="welcome-card">
+          <img class="welcome-mark" src="./icon.png" alt="" />
+          <h1>Pulire</h1>
+          <p>가구와 창문을 조절해 공기가 방 구석구석 닿게 하세요.</p>
+          <div class="howto">
+            <div><b>1</b>가구를 드래그해 바람길을 만들어요.</div>
+            <div><b>2</b>창문 크기를 조절해 공기의 양을 바꿔요.</div>
+            <div>
+              <b>3</b>녹색으로 채워지는 도달 범위와 목표 셀 공기량으로 점수를
+              높여요. 온도가 0이 되면 한 판이 끝나요.
+            </div>
+          </div>
+          <button class="welcome-go" id="enterGame">방 배치하기</button
+          ><span class="welcome-tip">가구는 격자에 맞춰 배치할 수 있어요</span>
+        </section>
+      </div>
+      <div class="completion" id="completion" hidden>
+        <div class="dialog">
+          <div class="emoji">❄️</div>
+          <h2>방이 시원해졌어요!</h2>
+          <p>이번 바람길 만들기를 완료했어요.</p>
+          <div class="final-results">
+            <div><span>이번 점수</span><strong><span id="finalScore">0</span><small> / 100</small></strong></div>
+            <div><span>이 방 최고 기록</span><strong><span id="finalBestScore">0</span><small> / 100</small></strong></div>
+          </div>
+          <div class="dialog-actions">
+            <button class="again" id="playAgain">같은 방 다시 하기</button
+            ><button class="newgame" id="playNewRoom">새 방 도전하기</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="./pulire-physics.js" defer></script>
+  </body>
+</html>
