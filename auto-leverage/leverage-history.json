@@ -250,7 +250,7 @@
       "date": "2022-01-20",
       "leverage": 0.8443773540329378,
       "raw_leverage": 0.8234361149099059,
-      "predicted_leverage": 0.7606123975408099
+      "predicted_leverage": 0.76061239754081
     },
     {
       "date": "2022-01-21",
@@ -406,35 +406,35 @@
       "date": "2022-02-28",
       "leverage": 0.7278753200152014,
       "raw_leverage": 0.7210596806499268,
-      "predicted_leverage": 0.700612762554103
+      "predicted_leverage": 0.7006127625541029
     },
     {
       "date": "2022-03-01",
       "leverage": 0.7210596806499268,
-      "raw_leverage": 0.7058608026979247,
-      "predicted_leverage": 0.6602641688419186
+      "raw_leverage": 0.7058608026979246,
+      "predicted_leverage": 0.6602641688419185
     },
     {
       "date": "2022-03-02",
-      "leverage": 0.7058608026979247,
-      "raw_leverage": 0.7033850603263089,
+      "leverage": 0.7058608026979246,
+      "raw_leverage": 0.7033850603263088,
       "predicted_leverage": 0.6959578332114612
     },
     {
       "date": "2022-03-03",
-      "leverage": 0.7033850603263089,
-      "raw_leverage": 0.70216138235045,
+      "leverage": 0.7033850603263088,
+      "raw_leverage": 0.7021613823504499,
       "predicted_leverage": 0.6984903484228733
     },
     {
       "date": "2022-03-04",
-      "leverage": 0.70216138235045,
-      "raw_leverage": 0.6958299860261208,
-      "predicted_leverage": 0.6768357970531331
+      "leverage": 0.7021613823504499,
+      "raw_leverage": 0.6958299860261207,
+      "predicted_leverage": 0.676835797053133
     },
     {
       "date": "2022-03-07",
-      "leverage": 0.6958299860261208,
+      "leverage": 0.6958299860261207,
       "raw_leverage": 0.6779567383252465,
       "predicted_leverage": 0.6243369952226236
     },
@@ -466,7 +466,7 @@
       "date": "2022-03-14",
       "leverage": 0.6812807013711231,
       "raw_leverage": 0.6820434125531232,
-      "predicted_leverage": 0.6843315460991233
+      "predicted_leverage": 0.6843315460991234
     },
     {
       "date": "2022-03-15",
@@ -514,7 +514,7 @@
       "date": "2022-03-24",
       "leverage": 0.7785204821925618,
       "raw_leverage": 0.7923064089456322,
-      "predicted_leverage": 0.8336641892048434
+      "predicted_leverage": 0.8336641892048433
     },
     {
       "date": "2022-03-25",
@@ -646,7 +646,7 @@
       "date": "2022-04-26",
       "leverage": 0.7880296470162446,
       "raw_leverage": 0.7532921673805955,
-      "predicted_leverage": 0.6490797284736478
+      "predicted_leverage": 0.6490797284736479
     },
     {
       "date": "2022-04-27",
@@ -868,7 +868,7 @@
       "date": "2022-06-17",
       "leverage": 0.6960893353339337,
       "raw_leverage": 0.6918398554293465,
-      "predicted_leverage": 0.6790914157155847
+      "predicted_leverage": 0.6790914157155846
     },
     {
       "date": "2022-06-21",
@@ -939,24 +939,24 @@
     {
       "date": "2022-07-07",
       "leverage": 0.7367254122715053,
-      "raw_leverage": 0.7433639872439687,
-      "predicted_leverage": 0.7632797121613585
+      "raw_leverage": 0.7433639872439686,
+      "predicted_leverage": 0.7632797121613584
     },
     {
       "date": "2022-07-08",
-      "leverage": 0.7433639872439687,
-      "raw_leverage": 0.7540980211073781,
+      "leverage": 0.7433639872439686,
+      "raw_leverage": 0.754098021107378,
       "predicted_leverage": 0.7863001226976065
     },
     {
       "date": "2022-07-11",
-      "leverage": 0.7540980211073781,
-      "raw_leverage": 0.7559283888641065,
+      "leverage": 0.754098021107378,
+      "raw_leverage": 0.7559283888641064,
       "predicted_leverage": 0.7614194921342916
     },
     {
       "date": "2022-07-12",
-      "leverage": 0.7559283888641065,
+      "leverage": 0.7559283888641064,
       "raw_leverage": 0.753185718169816,
       "predicted_leverage": 0.7449577060869446
     },
@@ -1270,7 +1270,7 @@
       "date": "2022-09-23",
       "leverage": 0.7484628606052354,
       "raw_leverage": 0.7372356616216639,
-      "predicted_leverage": 0.7035540646709495
+      "predicted_leverage": 0.7035540646709494
     },
     {
       "date": "2022-09-26",
@@ -1510,7 +1510,7 @@
       "date": "2022-11-18",
       "leverage": 0.7841439844660707,
       "raw_leverage": 0.7887208158254504,
-      "predicted_leverage": 0.8024513099035896
+      "predicted_leverage": 0.8024513099035895
     },
     {
       "date": "2022-11-21",
@@ -1869,66 +1869,66 @@
     {
       "date": "2023-02-16",
       "leverage": 0.8727826708848104,
-      "raw_leverage": 0.8694001008503012,
-      "predicted_leverage": 0.8592523907467731
+      "raw_leverage": 0.8694001008503011,
+      "predicted_leverage": 0.859252390746773
     },
     {
       "date": "2023-02-17",
-      "leverage": 0.8694001008503012,
-      "raw_leverage": 0.8673460636489987,
+      "leverage": 0.8694001008503011,
+      "raw_leverage": 0.8673460636489985,
       "predicted_leverage": 0.861183952045091
     },
     {
       "date": "2023-02-21",
-      "leverage": 0.8673460636489987,
-      "raw_leverage": 0.8532692439298858,
+      "leverage": 0.8673460636489985,
+      "raw_leverage": 0.8532692439298856,
       "predicted_leverage": 0.8110387847725469
     },
     {
       "date": "2023-02-22",
-      "leverage": 0.8532692439298858,
-      "raw_leverage": 0.8443520292921722,
+      "leverage": 0.8532692439298856,
+      "raw_leverage": 0.844352029292172,
       "predicted_leverage": 0.8176003853790316
     },
     {
       "date": "2023-02-23",
-      "leverage": 0.8443520292921722,
-      "raw_leverage": 0.8426557212212193,
+      "leverage": 0.844352029292172,
+      "raw_leverage": 0.8426557212212191,
       "predicted_leverage": 0.8375667970083606
     },
     {
       "date": "2023-02-24",
-      "leverage": 0.8426557212212193,
-      "raw_leverage": 0.8397657324059351,
+      "leverage": 0.8426557212212191,
+      "raw_leverage": 0.8397657324059349,
       "predicted_leverage": 0.8310957659600823
     },
     {
       "date": "2023-02-27",
-      "leverage": 0.8397657324059351,
-      "raw_leverage": 0.8407204226704138,
+      "leverage": 0.8397657324059349,
+      "raw_leverage": 0.8407204226704136,
       "predicted_leverage": 0.8435844934638498
     },
     {
       "date": "2023-02-28",
-      "leverage": 0.8407204226704138,
-      "raw_leverage": 0.8433851446280181,
+      "leverage": 0.8407204226704136,
+      "raw_leverage": 0.843385144628018,
       "predicted_leverage": 0.851379310500831
     },
     {
       "date": "2023-03-01",
-      "leverage": 0.8433851446280181,
-      "raw_leverage": 0.8458763837100588,
+      "leverage": 0.843385144628018,
+      "raw_leverage": 0.8458763837100587,
       "predicted_leverage": 0.8533501009561809
     },
     {
       "date": "2023-03-02",
-      "leverage": 0.8458763837100588,
-      "raw_leverage": 0.8520120271836917,
+      "leverage": 0.8458763837100587,
+      "raw_leverage": 0.8520120271836916,
       "predicted_leverage": 0.8704189576045906
     },
     {
       "date": "2023-03-03",
-      "leverage": 0.8520120271836917,
+      "leverage": 0.8520120271836916,
       "raw_leverage": 0.8618511863819214,
       "predicted_leverage": 0.8913686639766106
     },
@@ -1954,7 +1954,7 @@
       "date": "2023-03-09",
       "leverage": 0.8708654359181969,
       "raw_leverage": 0.8567194452962352,
-      "predicted_leverage": 0.8142814734303503
+      "predicted_leverage": 0.8142814734303502
     },
     {
       "date": "2023-03-10",
@@ -2332,7 +2332,7 @@
       "date": "2023-06-08",
       "leverage": 0.9517360031788755,
       "raw_leverage": 0.9591551425632028,
-      "predicted_leverage": 0.9814125607161844
+      "predicted_leverage": 0.9814125607161845
     },
     {
       "date": "2023-06-09",
@@ -2344,7 +2344,7 @@
       "date": "2023-06-12",
       "leverage": 0.9634480632621943,
       "raw_leverage": 0.9606417698063267,
-      "predicted_leverage": 0.9522228894387235
+      "predicted_leverage": 0.9522228894387234
     },
     {
       "date": "2023-06-13",
@@ -2374,7 +2374,7 @@
       "date": "2023-06-20",
       "leverage": 0.9676285341794467,
       "raw_leverage": 0.969699327357875,
-      "predicted_leverage": 0.97591170689316
+      "predicted_leverage": 0.9759117068931599
     },
     {
       "date": "2023-06-21",
@@ -2451,18 +2451,18 @@
     {
       "date": "2023-07-10",
       "leverage": 0.9643686151785109,
-      "raw_leverage": 0.9605745784223134,
-      "predicted_leverage": 0.9491924681537209
+      "raw_leverage": 0.9605745784223133,
+      "predicted_leverage": 0.9491924681537208
     },
     {
       "date": "2023-07-11",
-      "leverage": 0.9605745784223134,
-      "raw_leverage": 0.9589524544493185,
+      "leverage": 0.9605745784223133,
+      "raw_leverage": 0.9589524544493184,
       "predicted_leverage": 0.954086082530334
     },
     {
       "date": "2023-07-12",
-      "leverage": 0.9589524544493185,
+      "leverage": 0.9589524544493184,
       "raw_leverage": 0.9647946838733719,
       "predicted_leverage": 0.982321372145532
     },
@@ -2470,7 +2470,7 @@
       "date": "2023-07-13",
       "leverage": 0.9647946838733719,
       "raw_leverage": 0.9692254950522439,
-      "predicted_leverage": 0.9825179285888597
+      "predicted_leverage": 0.9825179285888596
     },
     {
       "date": "2023-07-14",
@@ -2602,7 +2602,7 @@
       "date": "2023-08-14",
       "leverage": 0.9431157288187926,
       "raw_leverage": 0.9468166972581314,
-      "predicted_leverage": 0.957919602576148
+      "predicted_leverage": 0.9579196025761482
     },
     {
       "date": "2023-08-15",
@@ -2715,18 +2715,18 @@
     {
       "date": "2023-09-11",
       "leverage": 0.968363098893283,
-      "raw_leverage": 0.970020080777786,
-      "predicted_leverage": 0.974991026431295
+      "raw_leverage": 0.9700200807777859,
+      "predicted_leverage": 0.9749910264312949
     },
     {
       "date": "2023-09-12",
-      "leverage": 0.970020080777786,
-      "raw_leverage": 0.9693838015891737,
+      "leverage": 0.9700200807777859,
+      "raw_leverage": 0.9693838015891736,
       "predicted_leverage": 0.9674749640233369
     },
     {
       "date": "2023-09-13",
-      "leverage": 0.9693838015891737,
+      "leverage": 0.9693838015891736,
       "raw_leverage": 0.9730222342386947,
       "predicted_leverage": 0.9839375321872579
     },
@@ -3016,7 +3016,7 @@
       "date": "2023-11-20",
       "leverage": 0.9637682605811007,
       "raw_leverage": 0.9690184266678536,
-      "predicted_leverage": 0.9847689249281125
+      "predicted_leverage": 0.9847689249281124
     },
     {
       "date": "2023-11-21",
@@ -3160,7 +3160,7 @@
       "date": "2023-12-26",
       "leverage": 0.9891508812221831,
       "raw_leverage": 0.9895492598817186,
-      "predicted_leverage": 0.9907443958603253
+      "predicted_leverage": 0.9907443958603254
     },
     {
       "date": "2023-12-27",
@@ -3243,12 +3243,12 @@
     {
       "date": "2024-01-17",
       "leverage": 0.9894097700782758,
-      "raw_leverage": 0.9804906335204311,
-      "predicted_leverage": 0.953733223846897
+      "raw_leverage": 0.980490633520431,
+      "predicted_leverage": 0.9537332238468968
     },
     {
       "date": "2024-01-18",
-      "leverage": 0.9804906335204311,
+      "leverage": 0.980490633520431,
       "raw_leverage": 0.9772243617333349,
       "predicted_leverage": 0.9674255463720467
     },
@@ -3472,7 +3472,7 @@
       "date": "2024-03-12",
       "leverage": 0.9605706484584762,
       "raw_leverage": 0.9644398002518731,
-      "predicted_leverage": 0.9760472556320638
+      "predicted_leverage": 0.976047255632064
     },
     {
       "date": "2024-03-13",
@@ -3586,7 +3586,7 @@
       "date": "2024-04-09",
       "leverage": 0.9518495411973211,
       "raw_leverage": 0.9520121523151339,
-      "predicted_leverage": 0.9524999856685722
+      "predicted_leverage": 0.9524999856685723
     },
     {
       "date": "2024-04-10",
@@ -4084,7 +4084,7 @@
       "date": "2024-08-07",
       "leverage": 0.8068452040742182,
       "raw_leverage": 0.7846639019493965,
-      "predicted_leverage": 0.7181199955749312
+      "predicted_leverage": 0.7181199955749311
     },
     {
       "date": "2024-08-08",
@@ -4138,7 +4138,7 @@
       "date": "2024-08-20",
       "leverage": 0.9176819622914217,
       "raw_leverage": 0.9222761056319031,
-      "predicted_leverage": 0.9360585356533471
+      "predicted_leverage": 0.936058535653347
     },
     {
       "date": "2024-08-21",
@@ -4342,7 +4342,7 @@
       "date": "2024-10-08",
       "leverage": 0.8669781585298133,
       "raw_leverage": 0.859201506239786,
-      "predicted_leverage": 0.835871549369704
+      "predicted_leverage": 0.8358715493697039
     },
     {
       "date": "2024-10-09",
@@ -4354,7 +4354,7 @@
       "date": "2024-10-10",
       "leverage": 0.85570619055853,
       "raw_leverage": 0.8532591961949276,
-      "predicted_leverage": 0.8459182131041204
+      "predicted_leverage": 0.8459182131041205
     },
     {
       "date": "2024-10-11",
@@ -4390,7 +4390,7 @@
       "date": "2024-10-18",
       "leverage": 0.8648546685429213,
       "raw_leverage": 0.87357790064352,
-      "predicted_leverage": 0.8997475969453166
+      "predicted_leverage": 0.8997475969453165
     },
     {
       "date": "2024-10-21",
@@ -4540,7 +4540,7 @@
       "date": "2024-11-22",
       "leverage": 0.9257884917180244,
       "raw_leverage": 0.9316821810446169,
-      "predicted_leverage": 0.9493632490243944
+      "predicted_leverage": 0.9493632490243943
     },
     {
       "date": "2024-11-25",
@@ -4582,7 +4582,7 @@
       "date": "2024-12-04",
       "leverage": 0.9736935735305389,
       "raw_leverage": 0.9763847444649696,
-      "predicted_leverage": 0.9844582572682617
+      "predicted_leverage": 0.9844582572682619
     },
     {
       "date": "2024-12-05",
@@ -5092,7 +5092,7 @@
       "date": "2025-04-09",
       "leverage": 0.6571330683927543,
       "raw_leverage": 0.6428498012945657,
-      "predicted_leverage": 0.6326036597295956
+      "predicted_leverage": 0.6326036597295955
     },
     {
       "date": "2025-04-10",
@@ -5116,7 +5116,7 @@
       "date": "2025-04-15",
       "leverage": 0.6168202942622519,
       "raw_leverage": 0.632382132208683,
-      "predicted_leverage": 0.6790676460479763
+      "predicted_leverage": 0.6790676460479762
     },
     {
       "date": "2025-04-16",
@@ -5128,7 +5128,7 @@
       "date": "2025-04-17",
       "leverage": 0.635472676226601,
       "raw_leverage": 0.6494975752292053,
-      "predicted_leverage": 0.6915722722370181
+      "predicted_leverage": 0.691572272237018
     },
     {
       "date": "2025-04-21",
@@ -5164,7 +5164,7 @@
       "date": "2025-04-28",
       "leverage": 0.7084708210689374,
       "raw_leverage": 0.7238562494101156,
-      "predicted_leverage": 0.77001253443365
+      "predicted_leverage": 0.7700125344336501
     },
     {
       "date": "2025-04-29",
@@ -5499,18 +5499,18 @@
     {
       "date": "2025-07-18",
       "leverage": 0.9187658175693919,
-      "raw_leverage": 0.9208216151792328,
-      "predicted_leverage": 0.9269890080087555
+      "raw_leverage": 0.9208216151792329,
+      "predicted_leverage": 0.9269890080087556
     },
     {
       "date": "2025-07-21",
-      "leverage": 0.9208216151792328,
-      "raw_leverage": 0.9214616928031548,
+      "leverage": 0.9208216151792329,
+      "raw_leverage": 0.9214616928031549,
       "predicted_leverage": 0.9233819256749212
     },
     {
       "date": "2025-07-22",
-      "leverage": 0.9214616928031548,
+      "leverage": 0.9214616928031549,
       "raw_leverage": 0.9227569112370533,
       "predicted_leverage": 0.9266425665387488
     },
@@ -5938,7 +5938,7 @@
       "date": "2025-10-30",
       "leverage": 0.9136334788697432,
       "raw_leverage": 0.9145760046103488,
-      "predicted_leverage": 0.9174035818321657
+      "predicted_leverage": 0.9174035818321656
     },
     {
       "date": "2025-10-31",
@@ -6082,7 +6082,7 @@
       "date": "2025-12-04",
       "leverage": 0.9059418679564013,
       "raw_leverage": 0.914339229242001,
-      "predicted_leverage": 0.9395313130988
+      "predicted_leverage": 0.9395313130988001
     },
     {
       "date": "2025-12-05",
@@ -6190,7 +6190,7 @@
       "date": "2025-12-31",
       "leverage": 0.9661812335820934,
       "raw_leverage": 0.9628322276702224,
-      "predicted_leverage": 0.9527852099346094
+      "predicted_leverage": 0.9527852099346095
     },
     {
       "date": "2026-01-02",
@@ -6478,7 +6478,7 @@
       "date": "2026-03-12",
       "leverage": 0.7900039587655066,
       "raw_leverage": 0.7785825173938056,
-      "predicted_leverage": 0.7443181932787025
+      "predicted_leverage": 0.7443181932787026
     },
     {
       "date": "2026-03-13",
@@ -6508,7 +6508,7 @@
       "date": "2026-03-19",
       "leverage": 0.7879487709356222,
       "raw_leverage": 0.7903209484154028,
-      "predicted_leverage": 0.7974374808547444
+      "predicted_leverage": 0.7974374808547443
     },
     {
       "date": "2026-03-20",
@@ -6550,7 +6550,7 @@
       "date": "2026-03-30",
       "leverage": 0.7450688173341804,
       "raw_leverage": 0.7327214311218633,
-      "predicted_leverage": 0.695679272484912
+      "predicted_leverage": 0.6956792724849121
     },
     {
       "date": "2026-03-31",
@@ -6580,7 +6580,7 @@
       "date": "2026-04-07",
       "leverage": 0.772333577567585,
       "raw_leverage": 0.7718428996366513,
-      "predicted_leverage": 0.7703708658438504
+      "predicted_leverage": 0.7703708658438503
     },
     {
       "date": "2026-04-08",
@@ -6748,7 +6748,7 @@
       "date": "2026-05-15",
       "leverage": 0.9031708781787939,
       "raw_leverage": 0.8994128979163996,
-      "predicted_leverage": 0.8881389571292164
+      "predicted_leverage": 0.8881389571292165
     },
     {
       "date": "2026-05-18",
@@ -6844,7 +6844,7 @@
       "date": "2026-06-09",
       "leverage": 0.9039434362970571,
       "raw_leverage": 0.8921382437863219,
-      "predicted_leverage": 0.8567226662541162
+      "predicted_leverage": 0.8567226662541163
     },
     {
       "date": "2026-06-10",
@@ -7174,7 +7174,7 @@
       "date": "2026-08-27",
       "leverage": 0.945261706649911,
       "raw_leverage": 0.9501506393571661,
-      "predicted_leverage": 0.9648174374789311
+      "predicted_leverage": 0.9648174374789312
     },
     {
       "date": "2026-08-28",
@@ -7210,7 +7210,7 @@
       "date": "2026-09-04",
       "leverage": 0.9527080025277901,
       "raw_leverage": 0.9549793018672765,
-      "predicted_leverage": 0.9617931998857358
+      "predicted_leverage": 0.9617931998857359
     },
     {
       "date": "2026-09-08",
