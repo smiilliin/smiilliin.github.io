@@ -1,20 +1,20 @@
 {
   "model": "VIX premium direct leverage",
-  "data_date": "2026-12-08",
-  "predicted_leverage": 0.8238394609205197,
+  "data_date": "2026-12-09",
+  "predicted_leverage": 0.8431652409228085,
   "target_volatility": 0.18,
   "target_max_drawdown": -0.35,
   "inverse_vol_alpha": 4.1,
   "ema_span": 7,
-  "raw_leverage": 0.8238394609205197,
-  "leverage": 0.8261484073388771,
-  "ema_leverage": 0.8261484073388771,
+  "raw_leverage": 0.8431652409228085,
+  "leverage": 0.825571172967762,
+  "ema_leverage": 0.825571172967762,
   "performance": {
-    "annual_volatility": 0.1447312469458559,
-    "sharpe": 0.5605260217190542,
-    "cagr": 0.07317237773686869,
-    "max_drawdown": -0.4113983957757038
+    "annual_volatility": 0.14472906768274837,
+    "sharpe": 0.5616930358355378,
+    "cagr": 0.07335262273078813,
+    "max_drawdown": -0.4113983989006178
   },
-  "active_start": "2006-12-18",
-  "active_end": "2026-12-08"
+  "active_start": "2006-12-19",
+  "active_end": "2026-12-09"
 }
